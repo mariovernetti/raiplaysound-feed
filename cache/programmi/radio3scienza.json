@@ -2027,7 +2027,7 @@
   "ContentItem-e755f0a7-5a87-48ac-9fa7-64f47ef7428f": {
     "mp3": "https://creativemedia4-rai-it.akamaized.net/podcastcdn/Rai/audiocut/30621450_1800.mp3",
     "date": "2026-10-19T10:15:00.000Z",
-    "resolvedAt": 1794900357595
+    "resolvedAt": 1796138492827
   },
   "ContentItem-0fb4c859-4dfe-44b7-8b59-c859b8919730": {
     "mp3": "https://creativemedia4-rai-it.akamaized.net/podcastcdn/Rai/audiocut/30630325_1800.mp3",
@@ -2077,7 +2077,7 @@
   "ContentItem-b564158f-4abf-4cc0-98b0-7f7a353b922d": {
     "mp3": "https://creativemedia4-rai-it.akamaized.net/podcastcdn/Rai/audiocut/30737587_1800.mp3",
     "date": "2026-11-02T11:03:00.000Z",
-    "resolvedAt": 1794900357322
+    "resolvedAt": 1796138491873
   },
   "ContentItem-0cfa80cd-88cb-45da-9b0d-a5446b235121": {
     "mp3": "https://creativemedia3-rai-it.akamaized.net/podcastcdn/Rai/audiocut/30746380_1800.mp3",
@@ -2127,7 +2127,7 @@
   "ContentItem-77b39e27-5cb9-4522-9e15-46b5403415d6": {
     "mp3": "https://creativemedia4-rai-it.akamaized.net/podcastcdn/Rai/audiocut/30853972_1800.mp3",
     "date": "2026-11-16T11:20:00.000Z",
-    "resolvedAt": 1794900356700
+    "resolvedAt": 1796138491039
   },
   "ContentItem-a86c69ac-6c88-4622-ae50-f646f4f8fd10": {
     "mp3": "https://creativemedia4-rai-it.akamaized.net/podcastcdn/Rai/audiocut/30862532_1800.mp3",
@@ -2168,5 +2168,15 @@
     "mp3": "https://creativemedia4-rai-it.akamaized.net/podcastcdn/Rai/audiocut/30945072_1800.mp3",
     "date": "2026-11-27T11:02:00.000Z",
     "resolvedAt": 1795849922333
+  },
+  "ContentItem-9d5e3b0b-a9ba-4b66-97b1-f9f7a516c06a": {
+    "mp3": "https://creativemedia4-rai-it.akamaized.net/podcastcdn/Rai/audiocut/30976884_1800.mp3",
+    "date": "2026-12-01T11:07:00.000Z",
+    "resolvedAt": 1796138488960
+  },
+  "ContentItem-8bdff814-7470-40c8-9dfe-06723e4a5683": {
+    "mp3": "https://creativemedia3-rai-it.akamaized.net/podcastcdn/Rai/audiocut/30968188_1800.mp3",
+    "date": "2026-11-30T11:10:00.000Z",
+    "resolvedAt": 1796138490216
   }
 }
